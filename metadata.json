@@ -1,0 +1,6 @@
+{
+  "name": "NirmalHome Lucknow — On-Demand Home Cleaning",
+  "description": "Trusted, hygienic on-demand home deep cleaning, kitchen, bathroom, sofa & water tank cleaning exclusively in Lucknow, Uttar Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
